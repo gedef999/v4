@@ -1,0 +1,7 @@
+﻿Sons CC0 utilises par Deep Rock Survivor Like.
+- Kenney.nl : RPG Audio, Impact Sounds, Sci-fi Sounds, Interface Sounds, Foley Sounds
+- rubberduck : 80 CC0 RPG SFX (OpenGameArt)
+- MentalSanityOff / qubodup : Jump Landing Sound (OpenGameArt, CC0)
+Licence : CC0 1.0
+Les fichiers voice_*, atk_* et les sons d'aptitude des monstres viennent de ces memes packs.
+Le dash utilise les woosh de Kenney Foley Sounds. L'impact des sauteuses utilise Jump Landing Sound.
